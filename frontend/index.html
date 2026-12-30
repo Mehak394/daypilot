@@ -12,32 +12,66 @@
         <h2>DayPilot</h2>
         <div>
             <a href="#">Home</a>
-            <a href="#">My Tasks</a>
-            <a href="#">Goals</a>
+            <a href="#taskInput">My Tasks</a>
+            <a href="#goalInput">Goals</a>
         </div>
-        <button>Get Started</button>
+        <button id="getStartedBtn">Get Started</button>
     </nav>
 
     <section class="hero">
         <h1>Plan Your Day, Achieve Your Goals</h1>
         <p>Manage your daily tasks and stay focused on what matters.</p>
-        <button>Start Planning</button>
+        <button id="startPlanningBtn">Start Planning</button>
     </section>
 
     <section class="cards">
         <div class="card">
-            <h3>My Tasks</h3>
-            <p>Organize your daily activities.</p>
-        </div>
+    <h3>My Tasks</h3>
+    <p>Organize your daily activities.</p>
+
+    <input type="text" id="taskInput" placeholder="Enter your task">
+
+    <button id="addTaskBtn">Add Task</button>
+
+    <ul id="taskList"></ul>
+</div>
         <div class="card">
-            <h3>Goal Tracking</h3>
-            <p>Track your progress and achieve your goals.</p>
-        </div>
+    <h3>Goal Tracking</h3>
+    <p>Track your progress and achieve your goals.</p>
+
+    <input type="text" id="goalInput" placeholder="Enter your goal">
+
+    <button id="addGoalBtn">Add Goal</button>
+
+    <ul id="goalList"></ul>
+</div>
         <div class="card">
-            <h3>Daily Progress</h3>
-            <p>Stay productive every day.</p>
-        </div>
+    <h3>Daily Progress</h3>
+    <p>Stay productive every day.</p>
+
+    <p>Total Tasks: <span id="totalTasks">0</span></p>
+    <p>Completed Tasks: <span id="completedTasks">0</span></p>
+    <p>Pending Tasks: <span id="pendingTasks">0</span></p>
+
+    <h3 id="progressPercentage">0% Completed</h3>
+
+    <progress id="progressBar" value="0" max="100"></progress>
+</div>
     </section>
+    <section class="planner" id="aiPlanner">
+    <div class="planner-content">
+        <span class="planner-tag">SMART PRODUCTIVITY</span>
+        <h2>Your Daily AI Planner</h2>
+        <p>Plan your priorities and organize your day efficiently.</p>
+
+        <textarea id="dailyPlanInput"
+            placeholder="Enter your tasks for today..."></textarea>
+
+        <button id="generatePlanBtn">Generate My Plan</button>
+
+        <div id="dailyPlanResult"></div>
+    </div>
+</section>
 
     <footer>
         <p>© 2026 DayPilot. All rights reserved.</p>
