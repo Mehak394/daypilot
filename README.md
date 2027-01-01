@@ -48,3 +48,15 @@ A simple and user-friendly application that helps users manage daily tasks, achi
 
 https://daypilot-dash-ecru.vercel.app
 
+\## Project Structure
+
+
+
+\- frontend-react: React application
+
+\- frontend: Frontend resources
+
+\- backend: Backend resources
+
+\- README.md: Project documentation
+
