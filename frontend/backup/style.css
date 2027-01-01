@@ -1,0 +1,383 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f8ff;
+    color: #252b48;
+    line-height: 1.6;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 7%;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px rgba(40, 35, 90, 0.07);
+}
+
+nav h2 {
+    color: #635bdb;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+nav a {
+    text-decoration: none;
+    color: #45445a;
+    margin: 0 16px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #635bdb;
+}
+
+/* Buttons */
+button {
+    background: #635bdb;
+    color: white;
+    border: none;
+    padding: 13px 23px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #4941bd;
+    transform: translateY(-2px);
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 110px 20px 100px;
+    background: linear-gradient(135deg, #eeedff, #f9f8ff, #e8e5ff);
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 52px);
+    max-width: 850px;
+    margin: 0 auto 20px;
+    line-height: 1.2;
+    color: #242044;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #69677c;
+    margin-bottom: 30px;
+}
+
+/* Dashboard Cards */
+.cards {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 28px;
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 65px 25px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    width: 340px;
+    border-radius: 18px;
+    border: 1px solid #ecebfa;
+    box-shadow: 0 8px 30px rgba(45, 40, 100, 0.06);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(99, 91, 219, 0.13);
+}
+
+.card h3 {
+    margin-bottom: 12px;
+    color: #5149c7;
+    font-size: 21px;
+}
+
+.card p {
+    color: #77758a;
+    margin-bottom: 10px;
+}
+
+/* Inputs */
+#taskInput,
+#goalInput {
+    padding: 13px;
+    width: 100%;
+    margin: 15px 0;
+    border: 1px solid #dedcf0;
+    border-radius: 9px;
+    outline: none;
+    font-size: 14px;
+}
+
+#taskInput:focus,
+#goalInput:focus {
+    border-color: #635bdb;
+    box-shadow: 0 0 0 3px #635bdb18;
+}
+
+/* Task and Goal Lists */
+#taskList,
+#goalList {
+    list-style: none;
+    margin-top: 15px;
+}
+
+#taskList li,
+#goalList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 12px;
+    margin-bottom: 10px;
+    background: #f6f5ff;
+    border-radius: 9px;
+    border: 1px solid #ecebfa;
+    flex-wrap: wrap;
+    font-size: 14px;
+}
+
+#taskList li span,
+#goalList li span {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+#taskList li button,
+#goalList li button {
+    padding: 8px 11px;
+    font-size: 12px;
+}
+
+/* Progress */
+progress {
+    width: 100%;
+    height: 13px;
+    accent-color: #635bdb;
+    margin-top: 15px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #252344;
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 18px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 70px 18px;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+        padding: 35px 18px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 420px;
+    }
+}
+/* Premium Hero Upgrade */
+
+.hero {
+    min-height: 420px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 90px 20px;
+    background:
+        radial-gradient(circle at 15% 20%, #dedaff 0, transparent 35%),
+        linear-gradient(135deg, #f7f5ff, #e9e6ff);
+}
+
+.hero h1 {
+    max-width: 800px;
+    font-size: clamp(36px, 5vw, 56px);
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    line-height: 1.2;
+    color: #242044;
+    margin-bottom: 22px;
+}
+
+.hero p {
+    max-width: 600px;
+    font-size: 18px;
+    color: #77738f;
+    margin-bottom: 30px;
+}
+
+.hero button {
+    padding: 15px 32px;
+    border-radius: 12px;
+    font-size: 16px;
+    box-shadow: 0 8px 20px rgba(99, 91, 219, 0.25);
+}
+/* Premium Dashboard Cards */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 65px 30px;
+}
+
+.card {
+    width: 100%;
+    min-width: 0;
+    background: #ffffff;
+    padding: 32px 26px;
+    border-radius: 20px;
+    border: 1px solid #e9e6ff;
+    box-shadow: 0 10px 30px rgba(67, 56, 150, 0.08);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(99, 91, 219, 0.16);
+}
+
+.card h3 {
+    font-size: 22px;
+    color: #5149c7;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #77758a;
+}
+
+@media (max-width: 850px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
+/* Professional Navigation */
+
+nav {
+    padding: 20px 7%;
+    background: rgba(255, 255, 255, 0.96);
+    border-bottom: 1px solid #eeecfa;
+}
+
+nav h2 {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+nav a {
+    font-size: 15px;
+    font-weight: 600;
+    padding: 10px 14px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #f0eeff;
+    color: #635bdb;
+}
+
+nav button {
+    padding: 13px 25px;
+    border-radius: 10px;
+    font-size: 15px;
+}
+/* Daily Planner Styling */
+
+.planner {
+    padding: 70px 25px;
+    background: linear-gradient(135deg, #eeedff, #f9f8ff);
+}
+
+.planner-content {
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+    background: white;
+    padding: 45px;
+    border-radius: 22px;
+    box-shadow: 0 12px 35px rgba(67, 56, 150, 0.10);
+}
+
+.planner-tag {
+    color: #635bdb;
+    font-weight: bold;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.planner h2 {
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.planner textarea {
+    width: 100%;
+    min-height: 130px;
+    padding: 15px;
+    margin: 20px 0;
+    border: 1px solid #dedcf0;
+    border-radius: 12px;
+    font-family: Arial, sans-serif;
+    resize: vertical;
+}
+
+#dailyPlanResult {
+    margin-top: 25px;
+    text-align: left;
+}
+
+#dailyPlanResult li {
+    padding: 12px;
+    margin: 8px 0;
+    background: #f5f3ff;
+    border-radius: 8px;
+}

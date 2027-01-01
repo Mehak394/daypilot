@@ -701,3 +701,18 @@ button {
     font-size: 10px;
   }
 }
+.data-form textarea {
+  width: 100%;
+  border: 1px solid #dedfeb;
+  border-radius: 7px;
+  padding: 11px;
+  background: white;
+  color: #30344b;
+  font: inherit;
+  resize: vertical;
+}
+
+.data-form textarea:focus {
+  outline: 2px solid #c7c1ff;
+  border-color: #7568ed;
+}
