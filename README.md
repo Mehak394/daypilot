@@ -60,3 +60,19 @@ https://daypilot-dash-ecru.vercel.app
 
 \- README.md: Project documentation
 
+\## Key Features
+
+
+
+\- Daily Task Management
+
+\- Goal Tracking
+
+\- Calendar View
+
+\- Productivity Analytics
+
+\- Responsive Dashboard
+
+\- User Settings
+
